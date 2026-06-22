@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дулати Университетінің Кітапханасы</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU" type="text/javascript"></script>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div class="top-info">
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>8 (7262) 45 74 33</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>lib@dulaty.kz</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span data-translate="hours">Дс.-Жм. 9.00 - 18.00</span>
+                </div>
+            </div>
+            <div class="top-right">
+                <div class="social-links">
+                    <a href="https://www.instagram.com/lib_du" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/lib.DU" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://vk.com/lib_du" target="_blank"><i class="fa-brands fa-vk"></i></a>
+                </div>
+                <div class="language-selector">
+                    <button class="lang-btn active" data-lang="kk">Kaz</button>
+                    <button class="lang-btn" data-lang="ru">Rus</button>
+                    <button class="lang-btn" data-lang="en">Eng</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="logo-link">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">DULATY</span>
+                    <span class="logo-subtitle" data-translate="lib_title">Кітапханасы</span>
+                </div>
+            </a>
+            <nav class="nav-menu">
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link active" id="home-nav-link" data-translate="menu_home">Басты бет</a>
+                </div>
+                
+                <div class="nav-dropdown">
+                    <a href="javascript:void(0)" class="nav-link" data-translate="menu_about">Кітапхана туралы <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="javascript:void(0)" data-page="history" data-parent="menu_about" data-current="about_history" data-translate="about_history">Тарихы</a>
+                        <a href="javascript:void(0)" data-page="structure" data-parent="menu_about" data-current="about_structure" data-translate="about_structure">Құрылымы</a>
+                        <a href="javascript:void(0)" data-page="management" data-parent="menu_about" data-current="about_management" data-translate="about_management">Басшылық</a>
+                        <a href="javascript:void(0)" data-page="librarians" data-parent="menu_about" data-current="about_librarians" data-translate="about_librarians">Пәндік кітапханашылар</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/kitapkhana-turaly/zhanalykhtar" target="_blank" data-translate="about_news">Жаңалықтар</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/kitapkhana-turaly/ebs/chvv" target="_blank" data-translate="about_open_res">Ашық қолжетімді ресурстар</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/kitapkhana-turaly/ebs/testilik-kholzhetimdilik" target="_blank" data-translate="about_trial_res">Тестілік қолжетімділік</a>
+                    </div>
+                </div>
+
+                <div class="nav-dropdown">
+                    <a href="javascript:void(0)" class="nav-link" data-translate="menu_readers">Оқырмандарға <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="https://drive.google.com/file/d/1KgC1Ea2sF96CSnpAdV6z_nSE847mOlzL/view?usp=sharing" target="_blank" data-translate="read_guide">Студент жолсілтемесі</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/okhyrmandarga/elektrondy-resurstardy-paidalanu-zhonindegi-nuskhaulykh" target="_blank" data-translate="read_instructions">Ресурстарды пайдалану нұсқаулығы</a>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdm5MkOqlvw4gR5dAuReXzj-qMtIlUTbBr6ETBRc84VxVsBQg/viewform?usp=header" target="_blank" data-translate="read_survey">Оқырман сауалнамасы</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/okhyrmandarga/khuzhattar" target="_blank" data-translate="read_order_lit">Әдебиеттерге тапсырыс беру</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/okhyrmandarga/baspalar" target="_blank" data-translate="read_pub_prices">Баспалар прайстары</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/okhyrmandarga/merzimdi" target="_blank" data-translate="read_order_periodicals">Мерзімді басылымдарға тапсырыс</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/okhyrmandarga/khyzmet-korsetu" target="_blank" data-translate="read_catalog_periodicals">Мерзімді басылымдар каталогы</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/okhyrmandarga/obespechennost-dystsyplyn-obrazovatelnykh-programm-uchebnoi-uchebno-metodycheskoi-y-nauchnoi-lyteraturoi-po-obshcheobrazovatelnym-bazovym-y-profylyruiushchym-dystsyplynam" target="_blank" data-translate="read_coverage">Пәндерді қамтамасыз ету</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/okhyrmandarga/top-100" target="_blank" data-translate="read_top100">ТОП - 100</a>
+                    </div>
+                </div>
+
+                <div class="nav-dropdown">
+                    <a href="javascript:void(0)" class="nav-link" data-translate="menu_researchers">Зерттеушілерге <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="https://drive.google.com/file/d/19Hx2CztXcuTIYplmxwR2JIAzpw8ME9xb/view" target="_blank" data-translate="res_metrics">Ғылымиметрикалық көрсеткіштер</a>
+                        <a href="https://drive.google.com/file/d/1s31RO_DE993cakQfMmJFndgV7OQ2zE3T/view?usp=sharing" target="_blank" data-translate="res_wos">Web of Science журналының метрикасы</a>
+                        <a href="https://drive.google.com/file/d/1_sPrIOGZuEWUwesnkuoYTL7jxX6wEluT/view?usp=sharing" target="_blank" data-translate="res_profiles">Зерттеуші профильдері</a>
+                        <a href="https://scholar.google.com/" target="_blank">Google Scholar</a>
+                    </div>
+                </div>
+
+                <div class="nav-dropdown">
+                    <a href="javascript:void(0)" class="nav-link" data-translate="menu_resources">Ресурстар <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="https://lib.dulaty.kz/index.php/kk/resurstar/zhana-kitaptar" target="_blank" data-translate="res_new_books">Жаңа кітаптар</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/resurstar/alashorda-isi-1920-1940-zhzh-khuzhattar-men-materyaldar" target="_blank" data-translate="res_alash">Алашорда ісі 1920-1940 жж.</a>
+                        <a href="https://dub.dulaty.kz/index.php/Bulletin" target="_blank" data-translate="res_bulletin">Dulaty University хабаршысы</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/resurstar/khazakh-tilinin-kholdanys-ayasyn-keneytuge-bagyttalgan-elektrondy-portaldar" target="_blank" data-translate="res_kaz_portals">Қазақ тілі электронды порталдары</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/resurstar/pedagogykalykh-gylymdar-elektrondy-kitapkhanasy" target="_blank" data-translate="res_ped_library">Педагогикалық электронды кітапхана</a>
+                        <a href="https://lib.dulaty.kz/index.php/kk/resurstar/byblyografyialykh-korsetkish" target="_blank" data-translate="res_bibliography">Библиографиялық көрсеткіш</a>
+                    </div>
+                </div>
+
+                <div class="nav-dropdown">
+                    <a href="javascript:void(0)" data-page="contacts" data-parent="menu_contacts" data-current="menu_contacts" class="nav-link" data-translate="menu_contacts">Байланыс</a>
+                </div>
+            </nav>
+            <div class="header-actions">
+                <button class="login-btn" id="open-login-btn">
+                    <i class="fa-regular fa-user"></i>
+                    <span id="login-btn-text" data-translate="login_btn">Жеке кабинет</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero-slider">
+            <div class="slider-wrapper">
+                <div class="slide active" style="background-image: linear-gradient(to right, rgba(10, 25, 47, 0.9) 30%, rgba(10, 25, 47, 0.4) 100%), url('https://lib.dulaty.kz/images/slider/2.jpg');">
+                    <div class="slide-content">
+                        <h1 class="slide-title" data-translate="slide1_title">Дулати Университетінің Электронды Кітапханасы</h1>
+                        <p class="slide-desc" data-translate="slide1_desc">Заманауи білім беру мен ғылымның цифрлық кеңістігі. Ең үздік әдебиеттер мен халықаралық базаларға қол жеткізіңіз.</p>
+                        <a href="#catalog-section" class="btn btn-gold" data-translate="slide1_btn">Каталогты қарау</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: linear-gradient(to right, rgba(10, 25, 47, 0.9) 30%, rgba(10, 25, 47, 0.4) 100%), url('https://lib.dulaty.kz/images/slider/RLS_9484.jpg');">
+                    <div class="slide-content">
+                        <h1 class="slide-title" data-translate="slide2_title">Жаңа ғылыми басылымдар мен зерттеулер</h1>
+                        <p class="slide-desc" data-translate="slide2_desc">Scopus, Web of Science және басқа да әлемдік электронды ресурстардың деректер қорына тікелей сілтемелер.</p>
+                        <a href="http://e-lib.dulaty.kz/" target="_blank" class="btn btn-outline" data-translate="slide2_btn">Ресурстарға өту</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: linear-gradient(to right, rgba(10, 25, 47, 0.9) 30%, rgba(10, 25, 47, 0.4) 100%), url('https://lib.dulaty.kz/images/slider/3.jpg');">
+                    <div class="slide-content">
+                        <h1 class="slide-title" data-translate="slide3_title">Заманауи оқу залдары</h1>
+                        <p class="slide-desc" data-translate="slide3_desc">Студенттер мен оқытушылардың тиімді жұмыс жасауына арналған жайлы орта мен озық технологиялар.</p>
+                        <a href="#stats-section" class="btn btn-gold" data-translate="slide3_btn">Статистиканы көру</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+            </div>
+            <button class="slider-arrow prev-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="slider-arrow next-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+        </section>
+
+        <section id="catalog-section" class="catalog">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title" data-translate="catalog_title">Ақпараттық-жаңалықтар орталығы</h2>
+                    <p class="section-subtitle" data-translate="catalog_subtitle">Кітапхананың соңғы жаңалықтары мен ресми электронды ресурстары</p>
+                </div>
+                <div class="catalog-controls">
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="catalog-search" data-translate-placeholder="search_placeholder" placeholder="Кітап атауы немесе авторы бойынша іздеу...">
+                    </div>
+                    <div class="filter-tabs">
+                        <button class="tab-btn active" data-category="all" data-translate="cat_all">Барлығы</button>
+                        <button class="tab-btn" data-category="news" data-translate="cat_news">Жаңалықтар мен Хабарландырулар</button>
+                        <button class="tab-btn" data-category="resources" data-translate="cat_el_resources">Электронды базалар</button>
+                    </div>
+                </div>
+                <div class="books-grid" id="books-container"></div>
+                
+                <div class="external-search-banner">
+                    <div class="ext-search-content">
+                        <h3 data-translate="ext_title">Е-Кітапхана электрон�                            <div id="yandex-map-container" style="width: 100%; height: 350px;"></div>r-events: none;"></i>
+                                    <text x="210" y="125" text-anchor="middle" fill="#0a1931" font-weight="700" font-size="12" font-family="var(--font-sans)">Төле би, 60</text>
+                                </g>
+                                <g class="map-pin" id="pin-tech" data-branch="tech">
+                                    <circle cx="120" cy="240" r="22" fill="rgba(10, 25, 49, 0.15)" class="pin-pulse" style="display: none;"/>
+                                    <circle cx="120" cy="240" r="12" fill="#c5a880" stroke="#0a1931" stroke-width="3"/>
+                                    <text x="120" y="215" text-anchor="middle" fill="#0a1931" font-weight="700" font-size="12" font-family="var(--font-sans)">Жамбыл, 16А</text>
+                                </g>
+                                <g class="map-pin" id="pin-water" data-branch="water">
+                                    <circle cx="380" cy="90" r="22" fill="rgba(10, 25, 49, 0.15)" class="pin-pulse" style="display: none;"/>
+                                    <circle cx="380" cy="90" r="12" fill="#c5a880" stroke="#0a1931" stroke-width="3"/>
+                                    <text x="380" y="65" text-anchor="middle" fill="#0a1931" font-weight="700" font-size="12" font-family="var(--font-sans)">Сәтпаев, 28</text>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="branches-info-column">
+                        <div class="branch-selector-cards">
+                            <div class="branch-selector-card active" data-branch="main">
+                                <h3 data-translate="branch_main">Бас ғимарат кітапханасы</h3>
+                                <p><i class="fa-solid fa-location-dot"></i> <span data-translate="address_text">Мекен-жайы:</span> <span data-translate="addr_main">Тараз қ., Төле би көшесі, 60</span></p>
+                            </div>
+                            <div class="branch-selector-card" data-branch="tech">
+                                <h3 data-translate="branch_tech">Технологиялық кешен кітапханасы</h3>
+                                <p><i class="fa-solid fa-location-dot"></i> <span data-translate="address_text">Мекен-жайы:</span> <span data-translate="addr_tech">Тараз қ., Жамбыл даңғылы, 16А</span></p>
+                            </div>
+                            <div class="branch-selector-card" data-branch="water">
+                                <h3 data-translate="branch_water">Су шаруашылығы кешені кітапханасы</h3>
+                                <p><i class="fa-solid fa-location-dot"></i> <span data-translate="address_text">Мекен-жайы:</span> <span data-translate="addr_water">Тараз қ., Сәтпаев көшесі, 28</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="floor-plan-mockup">
+                    <h3 class="floor-plan-title" data-translate="floor_select">Қабат макетін таңдаңыз:</h3>
+                    <div class="floor-selector-tabs">
+                        <button class="floor-tab active" data-floor="1" id="floor-tab-1">1-қабат</button>
+                        <button class="floor-tab" data-floor="2" id="floor-tab-2">2-қабат</button>
+                        <button class="floor-tab" data-floor="3" id="floor-tab-3">3-қабат</button>
+                    </div>
+                    <div class="floor-layout-wrapper">
+                        <div class="floor-layout-container" id="floor-layout-view"></div>
+                        <div class="room-details-panel" id="room-details-panel">
+                            <div class="room-details-empty" id="room-details-empty">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <p data-translate="room_click_hint">Бөлмені толық ақпарат алу үшін таңдаңыз</p>
+                            </div>
+                            <div class="room-details-content" id="room-details-content" style="display: none;">
+                                <div class="room-details-header">
+                                    <div class="room-icon-container"><i id="room-detail-icon" class="fa-solid fa-door-open"></i></div>
+                                    <h4 id="room-detail-title">Абонемент</h4>
+                                </div>
+                                <p id="room-detail-desc">Мұнда кітаптарды үйге алуға болады.</p>
+                                <div class="room-detail-info">
+                                    <div class="detail-info-item">
+                                        <i class="fa-solid fa-clock"></i>
+                                        <span id="room-detail-hours">9:00 - 18:00</span>
+                                    </div>
+                                    <div class="detail-info-item">
+                                        <i class="fa-solid fa-user-tie"></i>
+                                        <span id="room-detail-staff">Иржанова Г. Ж.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats-section" class="stats">
+            <div class="section-container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-book"></i></div>
+                        <div class="stat-num" data-val="520000">0</div>
+                        <div class="stat-label" data-translate="stat_books">Кітап қоры</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                        <div class="stat-num" data-val="14800">0</div>
+                        <div class="stat-label" data-translate="stat_users">Белсенді оқырмандар</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+                        <div class="stat-num" data-val="35">0</div>
+                        <div class="stat-label" data-translate="stat_databases">Деректер базасы</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-globe"></i></div>
+                        <div class="stat-num" data-val="185000">0</div>
+                        <div class="stat-label" data-translate="stat_online">Электронды жүктеулер</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section id="subpage-section" class="subpage-section" style="display: none;">
+        <div class="section-container">
+            <div class="breadcrumbs">
+                <a href="#" id="subpage-home-link" class="breadcrumb-item">
+                    <i class="fa-solid fa-house"></i>
+                    <span data-translate="menu_home">Басты бет</span>
+                </a>
+                <span class="separator">/</span>
+                <span id="breadcrumb-parent" class="breadcrumb-item">Кітапхана туралы</span>
+                <span class="separator">/</span>
+                <span id="breadcrumb-current" class="breadcrumb-item active">Тарихы</span>
+            </div>
+            <div class="subpage-card" id="subpage-content-area"></div>
+        </div>
+    </section>
+
+    <footer id="footer-section" class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>DULATY LIB</span>
+                </div>
+                <p class="footer-desc" data-translate="footer_desc">М.Х. Дулати атындағы Тараз өңірлік университетінің ғылыми-ақпараттық кітапханалық орталығы.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-translate="footer_links_title">Пайдалы сілтемелер</h4>
+                <ul>
+                    <li><a href="https://www.dulaty.kz" target="_blank">Dulaty University</a></li>
+                    <li><a href="/index.php/kk/bir-el-bir-kitap" target="_blank" data-translate="foot_onebook">Бір ел - бір кітап</a></li>
+                    <li><a href="/index.php/kk/vyrtualdy-kitap-kormesi" target="_blank" data-translate="foot_exhibition">Виртуалды кітап көрмесі</a></li>
+                    <li><a href="http://ulark.kz/" target="_blank" data-translate="foot_association">ҚР ЖОО кітапханалары қауымдастығы</a></li>
+                </ul>
+            </div>
+            <div class="footer-contacts">
+                <h4 data-translate="footer_contacts_title">Байланыс ақпараты</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Тараз қ., Төле би көшесі, 60</p>
+                <p><i class="fa-solid fa-phone"></i> 8 (7262) 45 74 33</p>
+                <p><i class="fa-solid fa-envelope"></i> lib@dulaty.kz</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dulaty University Library. <span data-translate="footer_rights">Барлық құқықтар қорғалған.</span></p>
+        </div>
+    </footer>
+
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-login">&times;</button>
+            <div class="auth-tabs">
+                <button class="auth-tab-btn active" id="tab-login" data-translate="login_tab">Кіру</button>
+                <button class="auth-tab-btn" id="tab-register" data-translate="register_tab">Тіркелу</button>
+            </div>
+            <div id="login-form-container">
+                <div class="modal-header">
+                    <h3 data-translate="login_title">Жүйеге кіру</h3>
+                    <p data-translate="login_subtitle">Студент немесе оқытушы аккаунтымен кіріңіз</p>
+                </div>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="username" data-translate="login_id_label">Оқырман билетінің нөмірі / ID</label>
+                        <input type="text" id="username" required placeholder="Мысалы: 20234509">
+                    </div>
+                    <div class="form-group">
+                        <label for="password" data-translate="login_pass_label">Құпия сөз</label>
+                        <input type="password" id="password" required placeholder="••••••••">
+                    </div>
+                    <div class="form-error" id="login-error-msg"></div>
+                    <button type="submit" class="btn btn-gold w-100" data-translate="login_submit_btn">Кіру</button>
+                </form>
+            </div>
+            <div id="register-form-container" style="display: none;">
+                <div class="modal-header">
+                    <h3 data-translate="register_title">Тіркелу</h3>
+                    <p data-translate="register_subtitle">Жаңа оқырман аккаунтын жасаңыз</p>
+                </div>
+                <form id="register-form">
+                    <div class="form-group">
+                        <label for="register-username" data-translate="login_id_label">Оқырман билетінің нөмірі / ID</label>
+                        <input type="text" id="register-username" required placeholder="Мысалы: 20234509">
+                    </div>
+                    <div class="form-group">
+                        <label for="register-name" data-translate="register_name_label">Аты-жөніңіз</label>
+                        <input type="text" id="register-name" required placeholder="Мысалы: Асылбек М.">
+                    </div>
+                    <div class="form-group">
+                        <label for="register-password" data-translate="login_pass_label">Құпия сөз</label>
+                        <input type="password" id="register-password" required placeholder="••••••••">
+                    </div>
+                    <div class="form-group">
+                        <label for="register-confirm-password" data-translate="register_confirm_pass_label">Құпия сөзді растау</label>
+                        <input type="password" id="register-confirm-password" required placeholder="••••••••">
+                    </div>
+                    <div class="form-error" id="register-error-msg"></div>
+                    <div class="form-success" id="register-success-msg" style="color: #2e7d32; font-size: 13px; margin-bottom: 15px; display: none;"></div>
+                    <button type="submit" class="btn btn-gold w-100" data-translate="register_submit_btn">Тіркелу</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-lg" id="reader-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-reader">&times;</button>
+            <div class="reader-header">
+                <h3 id="reader-book-title">Кітап атауы</h3>
+                <p id="reader-book-author">Автор</p>
+            </div>
+            <div class="reader-body">
+                <div class="reader-pages">
+                    <div class="reader-page" id="reader-page-content"></div>
+                </div>
+            </div>
+            <div class="reader-footer">
+                <button class="btn btn-outline" id="reader-prev-btn" data-translate="read_prev">Артқа</button>
+                <span class="reader-page-num"><span id="reader-current-page">1</span> / <span id="reader-total-pages">3</span></span>
+                <button class="btn btn-outline" id="reader-next-btn" data-translate="read_next">Алға</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="chat-widget" id="chat-widget">
+        <button class="chat-toggle-btn" id="chat-toggle">
+            <i class="fa-solid fa-comments"></i>
+            <span class="chat-pulse"></span>
+        </button>
+        <div class="chat-box" id="chat-box">
+            <div class="chat-header">
+                <div class="chat-avatar">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="chat-user-info">
+                    <span class="chat-name">AI GUL</span>
+                    <span class="chat-status" data-translate="chat_status">ИИ-ассистент (желіде)</span>
+                </div>
+                <button class="chat-close" id="chat-close-btn">&times;</button>
+            </div>
+            <div class="chat-messages" id="chat-messages-container"></div>
+            <div class="chat-suggestions" id="chat-suggestions-container"></div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" data-translate-placeholder="chat_input_placeholder" placeholder="Сұрақ қойыңыз...">
+                <button id="chat-send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
